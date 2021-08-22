@@ -1,0 +1,2 @@
+- `go fmt` our code. See #73, In the book _Go Programming Language_, in the first chapter author strongly recommends using the `gofmt` tool before each save, and we should do the same as well.
+- Use `closes #nnn` to close issues and link the changes back to the issue. See #72.
